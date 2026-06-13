@@ -1,7 +1,7 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Equitas_Mobile" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+<resources xmlns:tools="http://schemas.github.com/tools">
+    <style name="Theme.EquitasAI_Mobile" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/equitas_primary</item>
+        <item name="android:windowBackground">@color/equitas_bg</item>
+        <item name="android:statusBarColor">@color/equitas_bg</item>
     </style>
 </resources>
