@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Equitas AI</string>
+
+    <string name="tts_welcome">Equitas AI xin chào, tôi có thể giúp gì cho bạn?</string>
+    <string name="tts_listening">Đang lắng nghe câu lệnh từ bạn...</string>
+    <string name="tts_no_intent">Em chưa nghe rõ, anh chị có thể nói lại được không ạ?</string>
+
+    <string name="text_say_hey">Nói "Hey Equitas AI" để bắt đầu</string>
+    <string name="text_manual_start">Kích hoạt thủ công</string>
+    <string name="text_recommended_jobs">Công việc gợi ý bằng AI</string>
+
+    <string name="desc_mic_button">Nút bấm kích hoạt micro trợ lý ảo Equitas AI</string>
+    <string name="desc_status_listening">Trạng thái: Ứng dụng đang mở micro lắng nghe</string>
+</resources>

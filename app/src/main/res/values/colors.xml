@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="equitas_bg">#0F172A</color>
+
+    <color name="equitas_primary">#25B5BA</color>
+
+    <color name="equitas_card_bg">#64748B</color>
+
+    <color name="equitas_accent">#38BDF8</color>
+
+    <color name="equitas_dark_container">#1E293B</color>
+</resources>
